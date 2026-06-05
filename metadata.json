@@ -1,0 +1,6 @@
+{
+  "name": "SajuMetrics",
+  "description": "전통 명리학과 MBTI 성향 및 행동 예측 모델을 결합한 AI 개인화 운세 및 비즈니스 전략 인사이트 플랫폼",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
